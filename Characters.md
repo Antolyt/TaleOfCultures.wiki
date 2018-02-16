@@ -14,10 +14,20 @@ Role:
 * Points way to tutorials
 * Gives general tips
 * Gives quests for unlocking new characters and locations
+* lost his woman at the birth of their child, which was stolen by apes and became arrogant
 
 Personality: arrogant
 
-### Woodworker
+### Daughter of Mayor
+Requirement: Explore the forest
+
+Role:
+* mariable
+* was stolen by apes in childhood
+
+Personaly: wild girl
+
+### Forester
 Requirement: -
 
 Role:
@@ -75,16 +85,18 @@ Personality:
 Requirement: -
 
 Role:
+* mariable
 * Sell, buy and trading tutorial
 * Sells general items
 * Buys all items
 * Gives trading tips
 * Gives general quests
+* Wants to expand her business
 
-Personality:
+Personality: money maker
 
 ### Pharmacist
-Requirement: Become sick or go down
+Requirement: Build dock
 
 Role:
 * Brings player back to life after he goes down
@@ -92,8 +104,21 @@ Role:
 * Unlocks medicine crafting and gives tutorial
 * Give health tips
 * Gives quests for unlocking new medicine
+* Came in new world with his daughter to find a way to rescue her
 
-Personality: shy
+Personality: engaged to rescue daughter
+
+### Daughter of Pharmacist
+Requirement: Build dock
+
+Role:
+* marriable
+* ill until player safes her, else dies after 2 years
+* if mystic fruit -> healed
+* if devil -> becomes demon
+* if allready demon +  mystic fruit -> character become angel, body remain demon
+
+Personality: ill->daydreamer, healthy->angel, demon->demonic
 
 ### Smith
 Requirement: Build dock
@@ -126,5 +151,6 @@ Role:
 * Trains magic
 * Sells and buys alchemy related items
 * Gives evil quests
+* heales daughter of parmacist but turns her in a demon
 
 Personality: narcissistic
