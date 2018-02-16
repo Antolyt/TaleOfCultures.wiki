@@ -114,9 +114,9 @@ Requirement: Build dock
 Role:
 * marriable
 * ill until player safes her, else dies after 2 years
-* if mystic fruit -> healed
-* if devil -> becomes demon
-* if allready demon +  mystic fruit -> character become angel, body remain demon
+* if angel fruit -> healed and becomes angel
+* if devil fruit -> healed and becomes demon
+* if allready demon + angel fruit -> personality becomes angel, body remains demon
 
 Personality: ill->daydreamer, healthy->angel, demon->demonic
 
@@ -151,6 +151,6 @@ Role:
 * Trains magic
 * Sells and buys alchemy related items
 * Gives evil quests
-* heales daughter of parmacist but turns her in a demon
+* Gives demon fruit to heal daughter of parmacist but turns her into a demon
 
 Personality: narcissistic
