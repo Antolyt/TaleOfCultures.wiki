@@ -1,4 +1,4 @@
-# Arrival
+# Chapter 1: Arrival
 Requirement: -
 
 Current residents of town: 9 <br/>
@@ -10,7 +10,7 @@ The player(choice: man or woman) arrives at the new continent, which was blocked
 --> Breeding unlocked <br/>
 --> Multiple stores unlocked <br/>
 
-# Contact
+# Chapter 2: Contact
 Requirement: 10 days of play
 
 Current residents of town: 12 <br/>
@@ -21,7 +21,7 @@ The Party of the War Master returns. He explains that they found dangerous and i
 --> Fighting unlocked <br/>
 --> Fishing unlocked <br/>
 
-# Research
+# Chapter 3: Research
 Requirement: Repair the dock
 
 Current residents of town: 11 <br/>
@@ -32,7 +32,7 @@ A Scientist and a Doc with his daughter arrive. The Scientist comes with the tas
 The Doc comes with the task to patch up the soldiers if necessary and the goal to cure his daughter of her disease. He asks the player for help. <br/>
 --> Medicine unlocked <br/>
 
-# Forge
+# Chapter 4: Forge
 Requirement: 10 days after the repair of the dock
 
 Current residents of town: 14 <br/>
@@ -42,7 +42,7 @@ The Smith and the Miner and his son, a treasure Hunter, arrive. <br/>
 --> Forging unlocked <br/>
 --> Mine unlocked <br/>
 
-# Open play
+# Chapter 5: Choose Your Way
 
 The player is able to do what he wants.
 
