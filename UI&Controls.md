@@ -29,7 +29,7 @@
   <td>A</td>
  </tr>
  <tr>
-  <td>Attack</td>
+  <td>Use Item</td>
   <td>Left Klick</td>
   <td>X</td>
  </tr>
