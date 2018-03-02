@@ -34,8 +34,8 @@
   <td>X</td>
  </tr>
  <tr>
-  <td>Quickswap weapon</td>
-  <td>Mouse Wheel</td>
+  <td>Quickswap item</td>
+  <td>1, 2, 3, 4</td>
   <td>D-Pad</td>
  </tr>
  <tr>
