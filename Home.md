@@ -15,3 +15,7 @@ Behind _Tale of Cultures_ is the idea to create a simulation game like Harvest M
 [Sound](Sound)
 
 [UI & Controls](UI&Controls)
+
+
+
+[Ideas](Ideas)
